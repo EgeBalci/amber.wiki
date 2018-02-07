@@ -1,4 +1,3 @@
-# TODO
 
 - [ ] Add x64 support
 - [ ] Add MacOS support
