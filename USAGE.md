@@ -1,0 +1,17 @@
+
+    amber [options] file.exe
+
+    OPTIONS:
+      -k, --key       [string]        Custom cipher key
+      -ks,--keysize   <length>        Size of the encryption key in bytes (Max:255/Min:8)
+      --staged                        Generated a staged payload
+      --iat                           Uses import address table entries instead of hash api
+      --no-resource                   Don't add any resource
+      -v, --verbose                   Verbose output mode
+      -h, --help                      Show this massage
+
+* **-k/--key:** This parameter sets the following custom string as cipher key.<br>
+* **-ks/--keysize:** This parameter specifies the length of the randomly generated cipher key.<br>
+* **--staged:** If this flag is set, amber generates a reflective payload that can be used in multi stage attacks.<br>
+* **--iat:**  When this flag is set amber uses the import address table entries when calling the Windows API functions. (This option can be used for additional stealth against exploit mitigations such as Windows Defender Exploit Guard & EMET)<br>
+* **--no-resource:** When this flag passed amber don't add any resource or metadata to the output binary.(Also makes it smaller)
