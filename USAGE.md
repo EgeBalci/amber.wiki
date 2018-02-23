@@ -20,7 +20,7 @@
 In order to pack a file using docker image the folder that is containing the target file should be mounted with **-v** parameter.
 
 Example:
-`docker run -it -v /tmp/:/tmp/ amber /tmp/file.exe`
+`docker run -it -v /tmp/:/tmp/ egee/amber /tmp/file.exe`
 
 ## EXAMPLE USAGE VIDEOS
 * [Fileless ransomware deployment with powershell](https://www.youtube.com/watch?v=JVv_spX6D4U)
