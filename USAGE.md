@@ -21,3 +21,7 @@ In order to pack a file using docker image the folder that is containing the tar
 
 Example:
 `docker run -it -v /tmp/:/tmp/ amber /tmp/file.exe`
+
+## EXAMPLE USAGE VIDEOS
+* [Fileless ransomware deployment with powershell](https://www.youtube.com/watch?v=JVv_spX6D4U)
+* [Multi Stage EXE deployment with metasploit stagers](https://www.youtube.com/watch?v=3en0ftnjEpE)
