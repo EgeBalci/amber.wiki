@@ -31,8 +31,8 @@ SUPPORTED PLATFORMS:
         <td> 9.2 </td>
     </tr>
 </table>
-<strong>BUILD FROM SOURCE</strong>
-    git clone https://github.com/egebalci/Amber.git
-    ./setup.sh
-<strong>DOCKER</strong>
-    docker pull egee/amber
+<strong>FROM SOURCE</strong><br> 
+`git clone https://github.com/egebalci/Amber.git`
+`./setup.sh`
+<br><strong>DOCKER</strong><br>
+`docker pull egee/amber`
