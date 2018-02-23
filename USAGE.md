@@ -17,7 +17,7 @@
 * **--no-resource:** When this flag passed amber don't add any resource or metadata to the output binary.(Also makes it smaller)
 
 ## USAGE VIA DOCKER
-In order to pack a file with docker image the folder that is containing the target file should be mounted with **-v** parameter.
+In order to pack a file using docker image the folder that is containing the target file should be mounted with **-v** parameter.
 
 Example:
 `docker run -it -v /tmp/:/tmp/ amber /tmp/file.exe`
