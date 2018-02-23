@@ -2,13 +2,13 @@
     amber [options] file.exe
 
     OPTIONS:
-      -k, --key       [string]      Custom cipher key
-      -ks,--keysize   <length>      Size of the encryption key in bytes (Max:255/Min:8)
-      --staged                      Generated a staged payload
-      --iat                         Uses import address table entries instead of hash api
-      --no-resource                 Don't add any resource
-      -v, --verbose                 Verbose output mode
-      -h, --help                    Show this massage
+      -k, --key       [string]    Custom cipher key
+      -ks,--keysize   <length>    Size of the encryption key in bytes (Max:255/Min:8)
+      --staged                    Generated a staged payload
+      --iat                       Uses import address table entries instead of hash api
+      --no-resource               Don't add any resource
+      -v, --verbose               Verbose output mode
+      -h, --help                  Show this massage
 
 * **-k/--key:** This parameter sets the following custom string as cipher key.<br>
 * **-ks/--keysize:** This parameter specifies the length of the randomly generated cipher key.<br>
