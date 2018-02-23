@@ -32,7 +32,7 @@ SUPPORTED PLATFORMS:
     </tr>
 </table>
 <strong>FROM SOURCE</strong><br> 
-`git clone https://github.com/egebalci/Amber.git`
-`./setup.sh`
+git clone https://github.com/egebalci/Amber.git<br>
+./setup.sh
 <br><strong>DOCKER</strong><br>
-`docker pull egee/amber`
+docker pull egee/amber
