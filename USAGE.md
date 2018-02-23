@@ -15,3 +15,9 @@
 * **--staged:** If this flag is set, amber generates a reflective payload that can be used in multi stage attacks.<br>
 * **--iat:**  When this flag is set amber uses the import address table entries when calling the Windows API functions. (This option can be used for additional stealth against exploit mitigations such as Windows Defender Exploit Guard & EMET)<br>
 * **--no-resource:** When this flag passed amber don't add any resource or metadata to the output binary.(Also makes it smaller)
+
+## USAGE VIA DOCKER
+In order to pack a file with docker image the folder that is containing the target file should be mounted with **-v** parameter.
+
+Example:
+`docker run -it -v /tmp/:/tmp/ amber /tmp/file.exe`
