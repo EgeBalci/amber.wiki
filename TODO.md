@@ -5,6 +5,7 @@
 - [ ] Add more integrity checks to the file mapping function
 - [ ] Write a unpacker for Amber payloads
 - [ ] Add PE header scraper to map function
+- [ ] Change argument parsing mechanism
 - [x] Add a IAT parser shellcode to stub
 - [x] Add yara rules to repo
 - [x] Add RC4 encryption to payloads
