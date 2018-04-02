@@ -1,5 +1,6 @@
 
 - [ ] Add x64 support
+- [ ] Add resource loading method for payloads 
 - [ ] Add.NET file support
 - [ ] Add more integrity checks to the file mapping function
 - [ ] Write a unpacker for Amber payloads
