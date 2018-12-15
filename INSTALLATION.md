@@ -1,6 +1,6 @@
 
-    
-SUPPORTED PLATFORMS:
+From 2.0 release amber is now supported on all major platforms !
+
 <table>
     <tr>
         <th>Operative system</th>
@@ -31,9 +31,33 @@ SUPPORTED PLATFORMS:
         <td> 9.2 </td>
     </tr>
 </table>
-<strong>FROM SOURCE</strong><br> 
-git clone https://github.com/EgeBalci/Amber.git<br>
-cd Amber/setup<br>
-./setup.sh
-<br><strong>DOCKER</strong><br>
-docker pull egee/amber 
+
+
+***DEPENDENCIES***
+
+- [go](https://golang.org/dl/)
+- [NASM](https://www.nasm.us/)
+
+On *nix systems both of the dependencies can be installed with OS packet managers. (APT/PACMAN/YUM)
+
+
+Get one of the pre-build release [here](https://github.com/egebalci/amber/releases). Or get it with following alternatives.
+
+***GO (suggested)***
+```
+go get github.com/egebalci/amber
+```
+
+***BLACKARCH INSTALL***     
+```
+sudo pacman -S amber
+```
+
+***DOCKER INSTALL***
+
+[![Docker](http://dockeri.co/image/egee/amber)](https://hub.docker.com/r/egee/amber/)
+
+```
+docker pull egee/amber
+docker run -it egee/amber
+```
