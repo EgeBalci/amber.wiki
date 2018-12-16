@@ -12,7 +12,7 @@ From 2.0 release amber is now supported on all major platforms !
     </tr>
     <tr>
         <td>Kali linux</td>
-        <td> 2018.1\2017.1\2018.4 </td>
+        <td> 2017.1\2018.1\2018.4 </td>
     </tr>
     <tr>
         <td>Manjaro</td>
