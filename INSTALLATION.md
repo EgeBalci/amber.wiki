@@ -8,11 +8,11 @@ From 2.0 release amber is now supported on all major platforms !
     </tr>
     <tr>
         <td>Ubuntu</td>
-        <td> 16.04\16.10\17.04\17.08 </td>
+        <td> 16.04 - 18.04 </td>
     </tr>
     <tr>
         <td>Kali linux</td>
-        <td> 2018.1\2017.1 </td>
+        <td> 2018.1\2017.1\2018.4 </td>
     </tr>
     <tr>
         <td>Manjaro</td>
