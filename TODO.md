@@ -1,5 +1,6 @@
 
-
+- [ ] Add process hollowing stub
+- [ ] Remove all external dependencies
 - [ ] Add resource loading method for payloads 
 - [ ] Add.NET file support
 - [ ] Write a unpacker for Amber payloads
