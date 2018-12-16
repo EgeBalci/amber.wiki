@@ -30,6 +30,10 @@ From 2.0 release amber is now supported on all major platforms !
         <td>Debian</td>
         <td> 9.2 </td>
     </tr>
+    <tr>
+        <td>MacOS</td>
+        <td> Sierra </td>
+    </tr>
 </table>
 
 
